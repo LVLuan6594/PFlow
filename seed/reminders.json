@@ -1,0 +1,31 @@
+[
+  {
+    "id": "r1",
+    "projectId": "p1",
+    "taskId": null,
+    "title": "Cập nhật tiến độ tuần",
+    "content": "Đề nghị thành viên cập nhật tiến độ trước 16:00 thứ Sáu.",
+    "recipientIds": [
+      "u2",
+      "u3"
+    ],
+    "remindAt": "2026-12-04T15:00:00",
+    "dueAt": "2026-12-04",
+    "status": "Đang mở",
+    "priority": "Bình thường"
+  },
+  {
+    "id": "r2",
+    "projectId": "p1",
+    "taskId": "t2",
+    "title": "Hoàn thiện chức năng người dùng",
+    "content": "Kiểm tra các trường hợp phân quyền và đăng nhập.",
+    "recipientIds": [
+      "u3"
+    ],
+    "remindAt": "2026-12-02T09:00:00",
+    "dueAt": "2026-12-05",
+    "status": "Đang mở",
+    "priority": "Cao"
+  }
+]

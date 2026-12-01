@@ -1,0 +1,26 @@
+[
+  {
+    "id": "i1",
+    "code": "ISS-001",
+    "projectId": "p2",
+    "title": "Thiếu dữ liệu đầu vào cho chức năng khai thác",
+    "description": "Cần đơn vị sử dụng cung cấp bộ dữ liệu mẫu.",
+    "ownerId": "u2",
+    "collaboratorId": "u1",
+    "dueDate": "2026-12-03",
+    "status": "Đang xử lý",
+    "priority": "Cao"
+  },
+  {
+    "id": "i2",
+    "code": "ISS-002",
+    "projectId": "p1",
+    "title": "Cần xác nhận mẫu báo cáo",
+    "description": "Chờ thống nhất biểu mẫu báo cáo đầu ra.",
+    "ownerId": "u2",
+    "collaboratorId": "u1",
+    "dueDate": "2026-12-05",
+    "status": "Chờ phản hồi",
+    "priority": "Trung bình"
+  }
+]

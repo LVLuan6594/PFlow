@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ph1",
+    "projectId": "p1",
+    "name": "Khảo sát và phân tích",
+    "startDate": "2026-10-01",
+    "dueDate": "2026-10-31"
+  },
+  {
+    "id": "ph2",
+    "projectId": "p1",
+    "name": "Phát triển",
+    "startDate": "2026-11-01",
+    "dueDate": "2026-12-10"
+  },
+  {
+    "id": "ph3",
+    "projectId": "p1",
+    "name": "Kiểm thử và bàn giao",
+    "startDate": "2026-12-11",
+    "dueDate": "2026-12-20"
+  }
+]

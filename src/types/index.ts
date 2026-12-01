@@ -1,0 +1,10 @@
+export type Role = "business" | "pm" | "member" | "leader";
+export type User = { id:string; username:string; name:string; role:Role; roleLabel:string };
+export type Project = { id:string; code:string; name:string; customer:string; managerId:string; businessId:string; startDate:string; dueDate:string; status:string; plannedProgress:number; description:string };
+export type ProjectFunction = { id:string; projectId:string; code:string; name:string; description:string; source:string; confirmed:boolean; weight:number };
+export type Task = { id:string; projectId:string; functionId:string|null; parentId:string|null; name:string; assigneeId:string; startDate:string; dueDate:string; weight:number; progress:number; status:string; priority?:string; hasIssue?:boolean; description:string; updatedAt?:string };
+export type TaskUpdate = { id:string; taskId:string; projectId:string; updatedBy:string; progress:number; status:string; note:string; createdAt:string };
+export type TaskComment = { id:string; taskId:string; projectId:string; senderId:string; content:string; isIssueReport:boolean; readBy:string[]; createdAt:string };
+export type Notification = { id:string; recipientId:string; projectId:string; taskId?:string; title:string; content:string; type:string; readAt:string|null; createdAt:string };
+export type Issue = { id:string; code:string; projectId:string; title:string; description:string; ownerId:string; collaboratorId:string; dueDate:string; status:string; priority:string };
+export type Reminder = { id:string; projectId:string; taskId:string|null; title:string; content:string; recipientIds:string[]; remindAt:string; dueAt:string; status:string; priority:string };

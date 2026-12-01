@@ -1,0 +1,67 @@
+[
+  {
+    "id": "p1",
+    "code": "PF-2026-001",
+    "name": "Hệ thống quản lý hồ sơ điện tử",
+    "customer": "Đơn vị A",
+    "managerId": "u2",
+    "businessId": "u1",
+    "startDate": "2026-10-01",
+    "dueDate": "2026-12-20",
+    "status": "Đang triển khai",
+    "plannedProgress": 72,
+    "description": "Triển khai các chức năng quản lý hồ sơ, quy trình và báo cáo."
+  },
+  {
+    "id": "p2",
+    "code": "PF-2026-002",
+    "name": "Nền tảng quản lý dữ liệu chuyên ngành",
+    "customer": "Đơn vị B",
+    "managerId": "u2",
+    "businessId": "u1",
+    "startDate": "2026-09-15",
+    "dueDate": "2026-12-10",
+    "status": "Có nguy cơ chậm",
+    "plannedProgress": 80,
+    "description": "Xây dựng nền tảng dữ liệu và các màn hình khai thác."
+  },
+  {
+    "id": "p3",
+    "code": "PF-2026-003",
+    "name": "Cổng thông tin điều hành",
+    "customer": "Đơn vị C",
+    "managerId": "u2",
+    "businessId": "u1",
+    "startDate": "2026-11-01",
+    "dueDate": "2027-01-30",
+    "status": "Đang triển khai",
+    "plannedProgress": 38,
+    "description": "Cổng thông tin tổng hợp và điều hành."
+  },
+  {
+    "id": "p4",
+    "code": "PF-2026-004",
+    "name": "Ứng dụng quản lý tác nghiệp",
+    "customer": "Đơn vị D",
+    "managerId": "u2",
+    "businessId": "u1",
+    "startDate": "2026-08-01",
+    "dueDate": "2026-11-25",
+    "status": "Chậm tiến độ",
+    "plannedProgress": 100,
+    "description": "Ứng dụng hỗ trợ xử lý tác nghiệp nội bộ."
+  },
+  {
+    "id": "p5",
+    "code": "PF-2026-005",
+    "name": "Hệ thống báo cáo thống kê",
+    "customer": "Đơn vị E",
+    "managerId": "u2",
+    "businessId": "u1",
+    "startDate": "2026-10-15",
+    "dueDate": "2027-02-15",
+    "status": "Đang triển khai",
+    "plannedProgress": 24,
+    "description": "Hệ thống báo cáo và tổng hợp số liệu."
+  }
+]

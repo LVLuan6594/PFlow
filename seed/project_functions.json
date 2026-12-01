@@ -1,0 +1,72 @@
+[
+  {
+    "id": "f1",
+    "projectId": "p1",
+    "code": "F01",
+    "name": "Quản lý người dùng",
+    "description": "Quản lý tài khoản, vai trò và quyền truy cập.",
+    "source": "Phu_luc_chuc_nang.xlsx",
+    "confirmed": true,
+    "weight": 35
+  },
+  {
+    "id": "f2",
+    "projectId": "p1",
+    "code": "F02",
+    "name": "Quản lý hồ sơ",
+    "description": "Tiếp nhận, cập nhật và tra cứu hồ sơ.",
+    "source": "Phu_luc_chuc_nang.xlsx",
+    "confirmed": true,
+    "weight": 40
+  },
+  {
+    "id": "f3",
+    "projectId": "p1",
+    "code": "F03",
+    "name": "Báo cáo thống kê",
+    "description": "Tổng hợp và xuất báo cáo theo tiêu chí.",
+    "source": "Phu_luc_chuc_nang.xlsx",
+    "confirmed": true,
+    "weight": 25
+  },
+  {
+    "id": "f4",
+    "projectId": "p2",
+    "code": "F01",
+    "name": "Quản lý danh mục",
+    "description": "Quản lý danh mục dữ liệu chuyên ngành.",
+    "source": "Bang_chuc_nang.docx",
+    "confirmed": true,
+    "weight": 40
+  },
+  {
+    "id": "f5",
+    "projectId": "p2",
+    "code": "F02",
+    "name": "Khai thác dữ liệu",
+    "description": "Tìm kiếm và khai thác dữ liệu.",
+    "source": "Bang_chuc_nang.docx",
+    "confirmed": true,
+    "weight": 60
+  },
+  {
+    "id": "f6",
+    "projectId": "p3",
+    "code": "F01",
+    "name": "Trang thông tin tổng hợp",
+    "description": "Hiển thị thông tin và tin tức.",
+    "source": "Yeu_cau.pdf",
+    "confirmed": true,
+    "weight": 50
+  },
+  {
+    "id": "f7",
+    "projectId": "p3",
+    "code": "F02",
+    "name": "Bảng điều hành",
+    "description": "Tổng hợp chỉ số điều hành.",
+    "source": "Yeu_cau.pdf",
+    "confirmed": true,
+    "weight": 50
+  }
+]

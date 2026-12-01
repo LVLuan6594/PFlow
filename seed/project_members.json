@@ -1,0 +1,77 @@
+[
+  {
+    "projectId": "p1",
+    "userId": "u2",
+    "role": "pm"
+  },
+  {
+    "projectId": "p2",
+    "userId": "u2",
+    "role": "pm"
+  },
+  {
+    "projectId": "p3",
+    "userId": "u2",
+    "role": "pm"
+  },
+  {
+    "projectId": "p4",
+    "userId": "u2",
+    "role": "pm"
+  },
+  {
+    "projectId": "p5",
+    "userId": "u2",
+    "role": "pm"
+  },
+  {
+    "projectId": "p1",
+    "userId": "u1",
+    "role": "business"
+  },
+  {
+    "projectId": "p2",
+    "userId": "u1",
+    "role": "business"
+  },
+  {
+    "projectId": "p3",
+    "userId": "u1",
+    "role": "business"
+  },
+  {
+    "projectId": "p4",
+    "userId": "u1",
+    "role": "business"
+  },
+  {
+    "projectId": "p5",
+    "userId": "u1",
+    "role": "business"
+  },
+  {
+    "projectId": "p1",
+    "userId": "u3",
+    "role": "member"
+  },
+  {
+    "projectId": "p2",
+    "userId": "u3",
+    "role": "member"
+  },
+  {
+    "projectId": "p3",
+    "userId": "u3",
+    "role": "member"
+  },
+  {
+    "projectId": "p4",
+    "userId": "u3",
+    "role": "member"
+  },
+  {
+    "projectId": "p5",
+    "userId": "u3",
+    "role": "member"
+  }
+]

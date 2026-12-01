@@ -1,0 +1,34 @@
+[
+  {
+    "id": "u1",
+    "username": "kd.demo",
+    "name": "Nguyễn Minh Anh",
+    "role": "business",
+    "roleLabel": "Nhân viên Kinh doanh",
+    "passwordHash": "sha256:a607aad4e71ece46fe4fccd41d31ff2d4225431f46d858d8804d073c378a5d53"
+  },
+  {
+    "id": "u2",
+    "username": "qlda.demo",
+    "name": "Trần Quốc Bảo",
+    "role": "pm",
+    "roleLabel": "Quản lý dự án",
+    "passwordHash": "sha256:a607aad4e71ece46fe4fccd41d31ff2d4225431f46d858d8804d073c378a5d53"
+  },
+  {
+    "id": "u3",
+    "username": "tvda.demo",
+    "name": "Lê Hoàng Phúc",
+    "role": "member",
+    "roleLabel": "Nhân viên Lập trình",
+    "passwordHash": "sha256:a607aad4e71ece46fe4fccd41d31ff2d4225431f46d858d8804d073c378a5d53"
+  },
+  {
+    "id": "u4",
+    "username": "lanhdao.demo",
+    "name": "Ông Nguyễn Văn Hùng",
+    "role": "leader",
+    "roleLabel": "Lãnh đạo",
+    "passwordHash": "sha256:a607aad4e71ece46fe4fccd41d31ff2d4225431f46d858d8804d073c378a5d53"
+  }
+]

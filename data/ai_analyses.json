@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ai_1796032198286",
+    "documentId": "doc_1796032170204",
+    "projectId": "pro_1796032169290",
+    "provider": "mock",
+    "summary": "Đây là kết quả mô phỏng từ Mock AI Service. Người dùng cần kiểm tra trước khi xác nhận.",
+    "functions": [
+      {
+        "code": "AI-01",
+        "name": "Quản lý người dùng",
+        "description": "Nội dung được trích xuất mô phỏng; vui lòng kiểm tra và xác nhận.",
+        "source": "02-HopDong-PL2 - Copy.doc"
+      },
+      {
+        "code": "AI-02",
+        "name": "Quản lý danh mục",
+        "description": "Nội dung được trích xuất mô phỏng; vui lòng kiểm tra và xác nhận.",
+        "source": "02-HopDong-PL2 - Copy.doc"
+      },
+      {
+        "code": "AI-03",
+        "name": "Báo cáo thống kê",
+        "description": "Nội dung được trích xuất mô phỏng; vui lòng kiểm tra và xác nhận.",
+        "source": "02-HopDong-PL2 - Copy.doc"
+      }
+    ],
+    "createdAt": "2026-11-30T09:49:58.286Z",
+    "status": "Chờ xác nhận"
+  }
+]

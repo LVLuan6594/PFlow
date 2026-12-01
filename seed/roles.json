@@ -1,0 +1,18 @@
+[
+  {
+    "id": "business",
+    "name": "Nhân viên Kinh doanh"
+  },
+  {
+    "id": "pm",
+    "name": "Quản lý dự án"
+  },
+  {
+    "id": "member",
+    "name": "Nhân viên Lập trình"
+  },
+  {
+    "id": "leader",
+    "name": "Lãnh đạo"
+  }
+]

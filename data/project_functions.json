@@ -1,0 +1,38 @@
+[
+  {
+    "projectId": "pro_1796032169290",
+    "code": "AI-01",
+    "name": "Quản lý người dùng",
+    "description": "Nội dung được trích xuất mô phỏng; vui lòng kiểm tra và xác nhận.",
+    "source": "02-HopDong-PL2 - Copy.doc",
+    "confirmed": true,
+    "weight": 33,
+    "id": "pro_1796032201961",
+    "createdAt": "2026-11-30T09:50:01.961Z",
+    "createdBy": "u2"
+  },
+  {
+    "projectId": "pro_1796032169290",
+    "code": "AI-02",
+    "name": "Quản lý danh mục",
+    "description": "Nội dung được trích xuất mô phỏng; vui lòng kiểm tra và xác nhận.",
+    "source": "02-HopDong-PL2 - Copy.doc",
+    "confirmed": true,
+    "weight": 33,
+    "id": "pro_1796032201992",
+    "createdAt": "2026-11-30T09:50:01.992Z",
+    "createdBy": "u2"
+  },
+  {
+    "projectId": "pro_1796032169290",
+    "code": "AI-03",
+    "name": "Báo cáo thống kê",
+    "description": "Nội dung được trích xuất mô phỏng; vui lòng kiểm tra và xác nhận.",
+    "source": "02-HopDong-PL2 - Copy.doc",
+    "confirmed": true,
+    "weight": 33,
+    "id": "pro_1796032202023",
+    "createdAt": "2026-11-30T09:50:02.023Z",
+    "createdBy": "u2"
+  }
+]

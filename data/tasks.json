@@ -1,0 +1,20 @@
+[
+  {
+    "id": "task_1796032445333_0",
+    "projectId": "pro_1796032169290",
+    "functionId": "pro_1796032201961",
+    "parentId": null,
+    "name": "Quản lý người dùng",
+    "assigneeId": "u3",
+    "startDate": "2026-12-01",
+    "dueDate": "2027-12-28",
+    "weight": 100,
+    "progress": 19,
+    "status": "Đang thực hiện",
+    "description": "Nội dung được trích xuất mô phỏng; vui lòng kiểm tra và xác nhận.",
+    "createdAt": "2026-11-30T09:54:05.333Z",
+    "createdBy": "u2",
+    "hasIssue": false,
+    "updatedAt": "2026-11-30T10:15:01.298Z"
+  }
+]
